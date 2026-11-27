@@ -1,1 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benchmark Bizcon LLP | Business Consulting & Advisory</title>
+  <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-2xl font-bold text-blue-900 tracking-tight">
+        Benchmark <span class="text-blue-600">Bizcon LLP</span>
+      </a>
+      <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-blue-600 transition">About</a>
+        <a href="#services" class="hover:text-blue-600 transition">Services</a>
+        <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+      </nav>
+      <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-700 transition">
+        Get in Touch
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-blue-950 via-blue-900 to-slate-900 text-white py-24 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <p class="uppercase tracking-widest text-blue-300 text-xs font-semibold mb-3">
+        Strategic Business & Corporate Advisory
+      </p>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
+        Driving Sustainable Growth & Operational Excellence
+      </h1>
+      <p class="text-slate-300 text-lg max-w-2xl mx-auto mb-8">
+        Benchmark Bizcon LLP partners with growing enterprises to deliver tailored business consulting, strategic planning, and corporate advisory solutions.
+      </p>
+      <div class="flex justify-center gap-4">
+        <a href="#services" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-6 py-3 rounded-lg transition">
+          Explore Services
+        </a>
+        <a href="#contact" class="border border-slate-400 hover:border-white text-white font-semibold px-6 py-3 rounded-lg transition">
+          Schedule a Consultation
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6 max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">About Benchmark Bizcon LLP</h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Based in Baner, Pune, <strong>Benchmark Bizcon LLP</strong> is dedicated to helping organizations navigate complex business challenges, streamline operations, and unlock measurable value.
+        </p>
+        <p class="text-slate-600 leading-relaxed">
+          We combine deep industry insights with practical execution to support startups, SMEs, and established enterprises at every stage of their business lifecycle.
+        </p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100">
+        <h3 class="text-lg font-bold text-blue-900 mb-4">Why Partner With Us</h3>
+        <ul class="space-y-3 text-slate-600 text-sm">
+          <li class="flex items-start gap-2">
+            <span class="text-blue-600 font-bold">✓</span> Client-first, tailored advisory frameworks
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-blue-600 font-bold">✓</span> Transparent governance and compliance focus
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-blue-600 font-bold">✓</span> Actionable strategies designed for long-term scalability
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-blue-600 font-bold">✓</span> Experienced multidisciplinary advisory team
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="bg-white py-20 px-6 border-t border-slate-100">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 class="text-3xl font-bold text-slate-900 mb-3">Our Core Services</h2>
+        <p class="text-slate-600">Comprehensive consulting solutions structured around your business goals.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 hover:shadow-md transition">
+          <h3 class="text-xl font-bold text-blue-900 mb-2">Business Strategy</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Market entry planning, growth roadmaps, and competitive positioning tailored to evolving market dynamics.
+          </p>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 hover:shadow-md transition">
+          <h3 class="text-xl font-bold text-blue-900 mb-2">Corporate Advisory</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Structuring, governance frameworks, and operational risk management for resilient enterprise performance.
+          </p>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-50 border border-slate-200 hover:shadow-md transition">
+          <h3 class="text-xl font-bold text-blue-900 mb-2">Process Optimization</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Workflow audits, cost efficiency initiatives, and performance tracking to maximize organizational productivity.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6 max-w-6xl mx-auto">
+    <div class="bg-blue-950 text-white rounded-2xl p-8 md:p-12 grid md:grid-cols-2 gap-10">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Contact Us</h2>
+        <p class="text-slate-300 text-sm mb-6">
+          Reach out to discuss how Benchmark Bizcon LLP can support your upcoming business initiatives.
+        </p>
+        <div class="space-y-4 text-sm text-slate-200">
+          <p><strong>Office Address:</strong><br>Windsor Commerce, 4th Floor, Baner Road, Opp. Baner Telephone Exchange, Baner, Pune, Maharashtra 411045</p>
+          <p><strong>Business Hours:</strong><br>Mon – Fri: 8:35 AM – 6:00 PM | Sat: 10:30 AM – 4:00 PM</p>
+          <p><strong>Email:</strong><br>info@benchmarkbizcon.com</p>
+        </div>
+      </div>
+      <form class="space-y-4 bg-white text-slate-800 p-6 rounded-xl">
+        <div>
+          <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Full Name</label>
+          <input type="text" placeholder="Your Name" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-600" required />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Email Address</label>
+          <input type="email" placeholder="you@company.com" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-600" required />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Message</label>
+          <textarea rows="3" placeholder="How can we help?" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-600" required></textarea>
+        </div>
+        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 rounded-lg text-sm transition">
+          Send Inquiry
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 text-xs py-6 px-6 text-center">
+    <p>&copy; 2026 Benchmark Bizcon LLP. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
 
