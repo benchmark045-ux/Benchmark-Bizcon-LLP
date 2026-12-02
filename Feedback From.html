@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feedback & Complaints | Benchmark Bizcon LLP</title>
+
+    <style>
+        :root {
+            --navy: #101d35;
+            --gold: #c9a44c;
+            --light: #f4f6fa;
+            --text: #344054;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--navy);
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: var(--gold);
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        .logo small {
+            display: block;
+            color: white;
+            font-size: 10px;
+            letter-spacing: 4px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        .hero {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .hero h1 {
+            color: var(--gold);
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .form-container {
+            max-width: 760px;
+            background: white;
+            margin: 40px auto;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 5px 25px #00000012;
+        }
+
+        h2 {
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-top: 16px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 13px;
+            margin-top: 7px;
+            border: 1px solid #d0d5dd;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            border-radius: 6px;
+            padding: 14px;
+            margin-top: 23px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #b28c37;
+        }
+
+        .notice {
+            background: #fff8e7;
+            padding: 12px;
+            margin-top: 18px;
+            border-radius: 6px;
+            font-size: 13px;
+        }
+
+        footer {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .form-container {
+                margin: 20px 12px;
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        BENCHMARK
+        <small>BIZCON LLP</small>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About Us</a>
+        <a href="index.html#services">Services</a>
+        <a href="query.html">Submit Query</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Feedback & Complaints</h1>
+    <p>Your opinion helps us improve our services.</p>
+</section>
+
+<div class="form-container">
+
+    <h2>Share Your Experience</h2>
+
+    <p>
+        We value your feedback, suggestions and concerns.
+        Please provide the details below.
+    </p>
+
+    <form id="feedbackForm">
+
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your name" required>
+
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label for="phone">Mobile Number</label>
+        <input type="tel" id="phone" name="phone"
+               placeholder="Enter your mobile number"
+               pattern="[0-9+() -]{7,20}">
+
+        <label for="type">Feedback Type *</label>
+        <select id="type" name="type" required>
+            <option value="">-- Select Type --</option>
+            <option>Feedback</option>
+            <option>Suggestion</option>
+            <option>Complaint</option>
+        </select>
+
+        <label for="service">Related Service</label>
+        <select id="service" name="service">
+            <option value="">-- Select Service --</option>
+            <option>Wealth Management</option>
+            <option>Mutual Funds & Investments</option>
+            <option>Stock Market & Demat Accounts</option>
+            <option>Image Building</option>
+            <option>Liaisoning Services</option>
+            <option>Real Estate</option>
+            <option>Event Management Consultancy</option>
+            <option>Other</option>
+        </select>
+
+        <label for="reference">Reference Number (Optional)</label>
+        <input type="text" id="reference" name="reference"
+               placeholder="Enter reference number, if applicable">
+
+        <label for="message">Your Feedback / Complaint *</label>
+        <textarea id="message" name="message" rows="6"
+                  placeholder="Describe your feedback or complaint..."
+                  required></textarea>
+
+        <button type="submit">Submit Feedback</button>
+
+        <div class="notice">
+            Please do not include passwords, OTPs, PINs, card details
+            or other sensitive financial information.
+        </div>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>© 2026 Benchmark Bizcon LLP. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("feedbackForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const form = event.target;
+
+    if (!form.reportValidity()) return;
+
+    const data = new FormData(form);
+
+    const subject = encodeURIComponent(
+        "Website " + data.get("type") + " - Benchmark Bizcon LLP"
+    );
+
+    const body = encodeURIComponent(
+        "NEW FEEDBACK / COMPLAINT\n\n" +
+        "Name: " + data.get("name") + "\n" +
+        "Email: " + data.get("email") + "\n" +
+        "Phone: " + (data.get("phone") || "Not provided") + "\n" +
+        "Type: " + data.get("type") + "\n" +
+        "Service: " + (data.get("service") || "Not specified") + "\n" +
+        "Reference: " + (data.get("reference") || "Not provided") + "\n" +
+        "Message: " + data.get("message")
+    );
+
+    const businessEmail = "YOUR_EMAIL@example.com";
+
+    window.location.href =
+        "mailto:" + businessEmail +
+        "?subject=" + subject +
+        "&body=" + body;
+});
+</script>
+
+</body>
+</html>

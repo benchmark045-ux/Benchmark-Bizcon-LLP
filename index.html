@@ -52,14 +52,96 @@
         </div>
       </section>
 
-      <section class="intro" id="about">
-        <div class="section-label"><span>01</span> About us</div>
-        <div class="intro-heading">
-          <h2>More than advisors.<br /><em>Partners in progress.</em></h2>
-        </div>
-        <div class="intro-copy">
-          <p>Benchmark Bizcon LLP brings clarity to complex business decisions. We combine local insight with a strategic perspective to unlock opportunities across business, property and wealth.</p>
-          <a class="text-link" href="#contact">Know more about us <span>→</span></a>
+      <section id="about" class="about-section">
+        <div class="about-container">
+          <div class="about-heading">
+            <span class="section-label">ABOUT BENCHMARK BIZCON LLP</span>
+            <h2>Meet Our Founders</h2>
+            <p>
+              Experience, market knowledge and relationships built
+              through more than a decade in the financial industry.
+            </p>
+          </div>
+
+          <div class="about-intro">
+            <h3>Our Journey. Our Experience. Our Vision.</h3>
+            <p>
+              Benchmark Bizcon LLP brings together experienced
+              professionals with more than a decade of experience
+              in the financial and stockbroking industry.
+              Having started their careers at the grassroots level,
+              our partners have witnessed the market through its
+              highs and lows, developing practical industry knowledge,
+              market understanding and long-standing client
+              relationships.
+            </p>
+            <p>
+              Our vision is to build on this experience and expand
+              the EquiBulls footprint geographically while delivering
+              professional financial and investment-related services.
+            </p>
+          </div>
+
+          <div class="founder-grid">
+            <article class="founder-card">
+              <div class="founder-icon" aria-hidden="true">SJ</div>
+              <span class="founder-role">FINANCE &amp; INVESTMENTS</span>
+              <h3>Shriniwas M. Jakhotia</h3>
+              <p class="founder-qualification">Master's Degree in Finance</p>
+
+              <p>
+                With over 12 years of professional experience,
+                Shriniwas has worked with various corporates
+                at senior levels and possesses an in-depth
+                understanding of the stockbroking business.
+              </p>
+
+              <p>
+                He is known for his stock-selection ideas,
+                particularly identifying opportunities near
+                market bottoms, along with a disciplined
+                approach to exiting positions.
+              </p>
+
+              <div class="experience-tag">12+ Years Experience</div>
+            </article>
+
+            <article class="founder-card">
+              <div class="founder-icon" aria-hidden="true">RM</div>
+              <span class="founder-role">MARKETING &amp; CLIENT RELATIONS</span>
+              <h3>Ritesh R. Muthiyan</h3>
+              <p class="founder-qualification">Master's Degree in Marketing</p>
+
+              <p>
+                With over 12 years of professional experience,
+                Ritesh has worked with various corporates
+                at senior levels and developed strong
+                professional relationships.
+              </p>
+
+              <p>
+                He has established valuable relationships
+                with HNI, UHNI and corporate clients, bringing
+                a strong focus on client engagement,
+                relationship management and business growth.
+              </p>
+
+              <div class="experience-tag">12+ Years Experience</div>
+            </article>
+          </div>
+
+          <div class="founder-vision">
+            <h3>Our Vision</h3>
+            <p>
+              Both partners began their professional journeys
+              at the grassroots level of the broking industry.
+              Having experienced the major ups and downs of
+              financial markets, they bring practical knowledge,
+              resilience and a long-term vision to the business.
+              Together, they aim to take the EquiBulls footprint
+              to new geographies and create lasting value.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -139,6 +221,10 @@
             <h3 id="query-title">Submit Your Query</h3>
             <p>Tell us what you need. Our team will get in touch with you.</p>
             <form data-contact-form="query">
+              <div class="contact-honeypot" aria-hidden="true">
+                <label for="query-website">Leave this field empty</label>
+                <input id="query-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+              </div>
               <label for="query-name">Full Name *</label>
               <input id="query-name" name="name" type="text" autocomplete="name" required />
 
@@ -147,6 +233,20 @@
 
               <label for="query-phone">Mobile Number *</label>
               <input id="query-phone" name="phone" type="tel" autocomplete="tel" required />
+
+              <label for="query-company">Company / Organization</label>
+              <input id="query-company" name="company" type="text" autocomplete="organization" maxlength="150" />
+
+              <label for="query-city">City</label>
+              <input id="query-city" name="city" type="text" autocomplete="address-level2" maxlength="100" />
+
+              <label for="query-preferred-contact">Preferred Contact Method</label>
+              <select id="query-preferred-contact" name="preferred_contact">
+                <option value="">No preference</option>
+                <option>Email</option>
+                <option>Phone</option>
+                <option>WhatsApp</option>
+              </select>
 
               <label for="query-service">Select Your Query *</label>
               <select id="query-service" name="service" required>
@@ -165,6 +265,7 @@
               <textarea id="query-message" name="message" rows="5" placeholder="Write your query here..." required></textarea>
 
               <button type="submit">Submit My Query</button>
+              <p class="form-status" role="status" aria-live="polite" hidden></p>
             </form>
           </section>
 
@@ -172,6 +273,10 @@
             <h3 id="feedback-title">Feedback &amp; Complaints</h3>
             <p>We value your feedback, suggestions and concerns.</p>
             <form data-contact-form="feedback">
+              <div class="contact-honeypot" aria-hidden="true">
+                <label for="feedback-website">Leave this field empty</label>
+                <input id="feedback-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+              </div>
               <label for="feedback-name">Full Name *</label>
               <input id="feedback-name" name="name" type="text" autocomplete="name" placeholder="Enter your name" required />
 
@@ -179,7 +284,21 @@
               <input id="feedback-email" name="email" type="email" autocomplete="email" placeholder="Enter your email" required />
 
               <label for="feedback-phone">Mobile Number</label>
-              <input id="feedback-phone" name="phone" type="tel" autocomplete="tel" placeholder="Enter your mobile number" pattern="[0-9+() -]{7,20}" />
+              <input id="feedback-phone" name="phone" type="tel" autocomplete="tel" placeholder="Enter your mobile number" pattern="[0-9+\(\)\s\-]{7,20}" />
+
+              <label for="feedback-company">Company / Organization</label>
+              <input id="feedback-company" name="company" type="text" autocomplete="organization" maxlength="150" />
+
+              <label for="feedback-city">City</label>
+              <input id="feedback-city" name="city" type="text" autocomplete="address-level2" maxlength="100" />
+
+              <label for="feedback-preferred-contact">Preferred Contact Method</label>
+              <select id="feedback-preferred-contact" name="preferred_contact">
+                <option value="">No preference</option>
+                <option>Email</option>
+                <option>Phone</option>
+                <option>WhatsApp</option>
+              </select>
 
               <label for="feedback-type">Feedback Type *</label>
               <select id="feedback-type" name="type" required>
@@ -209,6 +328,7 @@
               <textarea id="feedback-message" name="message" rows="5" placeholder="Describe your feedback or complaint..." required></textarea>
 
               <button type="submit">Submit Feedback</button>
+              <p class="form-status" role="status" aria-live="polite" hidden></p>
               <p class="form-notice">Please do not include passwords, OTPs, PINs, card details or other sensitive financial information.</p>
             </form>
           </section>
@@ -218,7 +338,6 @@
       <section class="contact" id="contact">
         <p class="eyebrow light"><span></span> Start a conversation</p>
         <h2>Have a goal in mind?<br /><em>Let’s build the path.</em></h2>
-        <a class="primary-button" href="#query">Submit an enquiry <span>↗</span></a>
         <div class="contact-details" aria-label="Contact details">
           <p><span aria-hidden="true">📧</span> Email: <a href="mailto:benchmark045@gmail.com">benchmark045@gmail.com</a></p>
           <p>
